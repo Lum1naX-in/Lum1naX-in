@@ -21,8 +21,6 @@ Currently exploring broad directions in AI, including:
 
 - **GUI Parsing & Evaluation** — Explored XML + VLM fusion and evaluation workflows for mobile GUI understanding.
 - **Vision-based Interactive Games (NUS Exchange)** — Collaborated on gesture-controlled and pose-matching visual computing mini-games.
-- **UI & AI Workflow Internship** — Worked on Unity UI debugging and AI-assisted 2D UI prototyping.
-- **Virtual Teacher LLM Competition** — Built a RAG-based prototype and compared prompting strategies for a campus demo.
 
 ## Technical Stack
 
