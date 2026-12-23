@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Xin Luo">
+  <style>
+    .spark { transform-origin: 150px 150px; animation: spin 24s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="#1A1917" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>
+  <circle cx="150" cy="150" r="86" fill="#E28A67" fill-opacity="0.10"/>
+  <g class="spark" stroke="#E28A67" stroke-width="11" stroke-linecap="round">
+      <line x1="163.9" y1="151.9" x2="207.4" y2="158.1"/>
+      <line x1="161.0" y1="158.6" x2="186.2" y2="178.3"/>
+      <line x1="155.2" y1="163.0" x2="171.7" y2="203.8"/>
+      <line x1="148.1" y1="163.9" x2="143.6" y2="195.6"/>
+      <line x1="141.4" y1="161.0" x2="114.3" y2="195.7"/>
+      <line x1="137.0" y1="155.2" x2="107.3" y2="167.2"/>
+      <line x1="136.1" y1="148.1" x2="92.6" y2="141.9"/>
+      <line x1="139.0" y1="141.4" x2="113.8" y2="121.7"/>
+      <line x1="144.8" y1="137.0" x2="128.3" y2="96.2"/>
+      <line x1="151.9" y1="136.1" x2="156.4" y2="104.4"/>
+      <line x1="158.6" y1="139.0" x2="185.7" y2="104.3"/>
+      <line x1="163.0" y1="144.8" x2="192.7" y2="132.8"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text class="fade" x="290" y="128" font-size="60" font-weight="600" fill="#ECE9E2">Hi, I'm Xin Luo</text>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+    <text class="fade d2" x="292" y="176" font-size="24" fill="#D1CEC7">AI Undergraduate · Honor Class · Shanghai Jiao Tong University</text>
+    <rect class="fade d3" x="292" y="204" width="56" height="4" rx="2" fill="#E28A67"/>
+    <text class="fade d3" x="364" y="212" font-size="19" fill="#9B9488">AI Agents  ·  LLM Applications  ·  Multimodal Understanding</text>
+  </g>
+</svg>
